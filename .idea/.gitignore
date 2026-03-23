@@ -1,0 +1,144 @@
+# ==========================================
+# IntelliJ IDEA 相关
+# ==========================================
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# 用户特定配置（可选保留）
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf
+
+# 敏感或环境相关配置
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/aws.xml
+
+# Gradle/Maven 特定（IDEA 生成）
+.idea/gradle.xml
+.idea/libraries
+.idea/artifacts
+.idea/compiler.xml
+.idea/jarRepositories.xml
+.idea/modules.xml
+.idea/*.iml
+.idea/modules
+
+# ==========================================
+# Java/Kotlin 编译输出
+# ==========================================
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# ==========================================
+# Maven
+# ==========================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ==========================================
+# Gradle
+# ==========================================
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+gradle-app.setting
+.gradletasknamecache
+
+# ==========================================
+# 操作系统文件
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 日志与临时文件
+# ==========================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+
+# ==========================================
+# 测试报告与覆盖率
+# ==========================================
+test-output/
+reports/
+coverage/
+*.ec
+*.em
+
+# ==========================================
+# 本地环境配置（按需调整）
+# ==========================================
+.env
+.env.local
+.env.*.local
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+
+# ==========================================
+# 其他工具
+# ==========================================
+# VS Code（如果混用）
+.vscode/
+*.code-workspace
+
+# Eclipse（如果混用）
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans（如果混用）
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
